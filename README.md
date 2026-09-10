@@ -1,4 +1,4 @@
-# OGOP_image_to_surface_Mesh
+# image_to_model
 Converts an uploaded image to an OBJ Mesh surface. 
 
 ## Homepage and file access
